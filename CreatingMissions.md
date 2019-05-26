@@ -1,13 +1,12 @@
 # Table of Contents
 
-- [Table of Contents](#table-of-contents)
-- [Introduction](#introduction)
-- [Text replacements](#text-replacements)
-- [Basic mission characteristics](#basic-mission-characteristics)
-- [Conditions](#conditions)
-- [Source and destination filters](#source-and-destination-filters)
-- [Non-Player Characters (NPCs)](#non-player-characters-npcs)
-- [Triggers](#triggers)
+* [Introduction](#intro)
+* [Text replacements](#replacement)
+* [Basic mission characteristics](#basics)
+* [Conditions](#conditions)
+* [Source and destination filters](#filters)
+* [Non-Player Characters (NPCs)](#npcs)
+* [Triggers](#triggers)
 
 <a name="intro"/>
 
